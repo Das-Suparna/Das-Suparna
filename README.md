@@ -7,11 +7,11 @@ I am Suparna Das 👩🏻
 
 <p style="background-color: #00000">
 
-- 🔭 I’m currently pursuing bachelor's degree course
+- 🔭 I’m currently pursuing Master's degree course
 
 - 🌱 I’m currently learning programming 
 
-- 👯 I’m looking forward collaborating to connect front-end towards back-end
+- 👯 I’m looking forward collaborating in AI powered applications
 
 - 🤔 I’m looking for exploring and learning new things
 
